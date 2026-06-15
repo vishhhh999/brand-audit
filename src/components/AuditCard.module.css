@@ -1,0 +1,391 @@
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 500ms cubic-bezier(0.34, 1.56, 0.64, 1),
+              transform 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Card header */
+.cardHeader {
+  padding: 32px 36px 28px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.brandMeta {
+  flex: 1;
+}
+
+.cardLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.brandName {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.oneLiner {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  max-width: 460px;
+}
+
+/* Conformity score */
+.conformityBlock {
+  min-width: 160px;
+  flex-shrink: 0;
+}
+
+.conformityLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.conformityTrack {
+  width: 100%;
+  height: 3px;
+  background: var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.conformityFill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 2px;
+  transition: width 800ms cubic-bezier(0.34, 1.56, 0.64, 1) 300ms;
+}
+
+.conformityValues {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.conformityMin,
+.conformityMax {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-tertiary);
+}
+
+.conformityScore {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+/* Divider */
+.divider {
+  height: 1px;
+  background: var(--border);
+  margin: 0 36px;
+}
+
+/* Body text */
+.bodyText {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.monoText {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+/* Keywords */
+.keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.keyword {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--text-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 4px 10px;
+  text-transform: uppercase;
+}
+
+/* Tone grid */
+.toneGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.toneField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.toneFieldLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  display: block;
+}
+
+.toneFieldText {
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+/* Audience */
+.audienceGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.audienceField {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gapBlock {
+  border-left: 2px solid rgba(200, 185, 154, 0.3);
+  padding-left: 16px;
+  margin-top: 8px;
+}
+
+.gapLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.gapText {
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+/* Industry */
+.industryMeta {
+  margin-bottom: 12px;
+}
+
+.industryCategory {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--text-primary);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 4px 10px;
+}
+
+.conventionsBlock {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Signal vs Intent */
+.signalGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.signalField {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.deltaBlock {
+  background: var(--bg-elevated);
+  border: 1px solid rgba(200, 185, 154, 0.15);
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+}
+
+.deltaLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.deltaText {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text-primary);
+}
+
+/* Weaknesses */
+.weaknessList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  list-style: none;
+}
+
+.weaknessItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.weaknessItem:last-child {
+  border-bottom: none;
+}
+
+.weaknessIndex {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+.weaknessText {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+/* Primary lever */
+.leverBlock {
+  border-left: 2px solid var(--accent);
+  padding-left: 20px;
+}
+
+.leverText {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* References */
+.references {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.reference {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 14px;
+  letter-spacing: 0.04em;
+}
+
+/* Card footer */
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 36px;
+  border-top: 1px solid var(--border);
+  background: var(--bg-base);
+}
+
+.footerMono {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+}
+
+.footerTimestamp {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-tertiary);
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 640px) {
+  .cardHeader {
+    flex-direction: column;
+    padding: 24px 20px 20px;
+    gap: 24px;
+  }
+
+  .brandName {
+    font-size: 28px;
+  }
+
+  .conformityBlock {
+    width: 100%;
+  }
+
+  .toneGrid,
+  .audienceGrid,
+  .signalGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .divider {
+    margin: 0 20px;
+  }
+
+  .cardFooter {
+    padding: 16px 20px;
+  }
+}

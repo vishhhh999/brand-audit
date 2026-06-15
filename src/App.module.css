@@ -1,0 +1,220 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 40px;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: var(--bg-base);
+  z-index: 10;
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--accent);
+}
+
+.headerMeta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-tertiary);
+  letter-spacing: 0.06em;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Input state */
+.inputState {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px;
+  min-height: calc(100vh - 65px - 53px);
+  animation: fadeUp 500ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.hero {
+  max-width: 560px;
+  width: 100%;
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.heroHeadline {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 6vw, 64px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+}
+
+.heroAccent {
+  color: var(--accent);
+}
+
+.heroSub {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+/* Audit state */
+.auditState {
+  max-width: 840px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+  animation: fadeIn 300ms ease both;
+}
+
+.auditHeader {
+  margin-bottom: 32px;
+}
+
+.resetBtn {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-tertiary);
+  letter-spacing: 0.04em;
+  transition: color var(--transition-fast);
+  padding: 0;
+}
+
+.resetBtn:hover {
+  color: var(--accent);
+}
+
+/* Loading */
+.loadingState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px;
+  gap: 16px;
+}
+
+.loadingSpinner {
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 800ms linear infinite;
+  margin-bottom: 8px;
+}
+
+.loadingText {
+  font-family: var(--font-display);
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.loadingSubtext {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-tertiary);
+  letter-spacing: 0.04em;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Error */
+.errorState {
+  padding: 40px;
+  border: 1px solid rgba(235, 87, 87, 0.2);
+  border-radius: var(--radius-lg);
+  background: rgba(235, 87, 87, 0.04);
+}
+
+.errorLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--error);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.errorMessage {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.retryBtn {
+  font-family: var(--font-display);
+  font-size: 13px;
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 8px 16px;
+  transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.retryBtn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 40px;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-tertiary);
+  letter-spacing: 0.04em;
+}
+
+.footerDot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--border-strong);
+}
+
+@media (max-width: 640px) {
+  .header {
+    padding: 20px 20px;
+  }
+
+  .inputState {
+    padding: 48px 20px;
+  }
+
+  .hero {
+    text-align: left;
+  }
+
+  .heroSub {
+    margin: 0;
+  }
+
+  .footer {
+    padding: 16px 20px;
+  }
+}
